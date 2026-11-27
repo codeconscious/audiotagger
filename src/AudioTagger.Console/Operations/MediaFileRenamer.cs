@@ -42,7 +42,7 @@ public sealed class MediaFileRenamer : IPathOperation
 
         if (eligibleMediaFiles.Count == 0)
         {
-            printer.Warning($"None of the {mediaFiles.Count} files provided are eligible for renaming.");
+            printer.Print($"None of the {mediaFiles.Count} files provided are eligible for renaming.");
             return;
         }
 
