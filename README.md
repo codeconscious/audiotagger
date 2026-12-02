@@ -6,6 +6,8 @@ This is a little labor-of-love project that I work on in my spare time. While I 
 
 Additionally, your original audio files will be modified during selected operations, so I recommend making backups of your files to be safe.
 
+[![Build And Test](https://github.com/codeconscious/audiotagger/actions/workflows/build-test.yml/badge.svg)](https://github.com/codeconscious/audiotagger/actions/workflows/build-test.yml)
+
 ## Requirements
 
 - [.NET 10 runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
